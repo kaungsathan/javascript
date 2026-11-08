@@ -1,0 +1,25 @@
+<html>
+    <script>
+        let arr = [1,2,3,4,5,6];
+
+        let elementToDelete = [3,5];
+
+        for (item of elementToDelete)
+        {
+            let index = arr.indexOf(item);
+            arr.splice(index,1);
+        }
+        console.log('arr ', arr);
+
+        let arr2 = new Array(5);
+        arr2.fill(0);
+        console.log('arr2 ', arr2);
+
+        let a = [1,2,3,4,5,1,NaN];
+        console.log('lastIndex ', a.lastIndexOf(1)); //5   
+        console.log('lastIndex ', a.lastIndexOf(12)); //-1   
+
+        console.log('indexOf ', a.indexOf(NaN)); // indexOf can't find NaN
+        console.log('includes ', a.includes(NaN)); // includes can find NaN
+    </script>
+</html>
