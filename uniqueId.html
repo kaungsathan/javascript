@@ -1,0 +1,20 @@
+<html>
+    <script>
+        function uniqueId()
+        {
+            console.log('Unique Id');
+            return uniqueId.id++;
+        }
+        uniqueId.id = 0;
+        console.log(uniqueId());
+        console.log(uniqueId());
+        console.log(uniqueId());
+
+        console.log('name ', uniqueId.name);
+
+        (function(mes){
+            console.log(mes);
+            console.log('IIFE');
+        })('invoke');
+    </script>
+</html>

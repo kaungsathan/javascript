@@ -1,0 +1,43 @@
+<html>
+    <script>
+        // function expression
+        let fun = function () {
+            console.log('hello');
+        }
+        fun();
+
+        let fun2 = () => console.log('arrow function');
+        fun2(); 
+
+        // conditional invocation
+        fun = null;
+        fun?.();
+
+        let obj = {
+            name: 'jhon',
+            age: 20,
+            display (mes) {
+                console.log(`${mes} ${this.name} & ${this.age}`);
+            }
+        }
+
+        let obj2 = {
+            name: 'wick',
+            age: 34,
+        }
+
+        let fun3 = obj.display;
+        fun3.call(obj2, 'hello');
+        fun3.apply(obj, ['hello'])
+
+        let fun4 = obj.display.bind(obj2);
+        fun4('hello bind');
+
+        function demo()
+        {
+            console.log(arguments);
+            console.log(typeof arguments);
+        }
+        demo('hello',1,2,3);
+    </script>
+</html>
