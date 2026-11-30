@@ -28,7 +28,7 @@ function book()
     console.log('book');
 }
 
-function once(fn)
+function once(fn) //HOF - higer order function -> accept function or return function
 {
     let done = false;
     return function()

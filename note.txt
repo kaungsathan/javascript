@@ -1,0 +1,10 @@
+Closure
+- state management using function
+- inner function can use outer function variables
+
+HOF ( Higher order function )
+- Function that accept function as parameter or return function
+
+Pure function
+- No side effect ( IO operation or mutation objects or modify variables etc )
+- Same input same output 
