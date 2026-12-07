@@ -1,0 +1,15 @@
+<html>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ramda/0.31.3/ramda.min.js"></script>
+    <script>
+        let nums = [1,1,1,2,2,3,1,3,3], k = 2;
+        
+        let result = R.pipe(
+            R.countBy(R.identity),
+            R.toPairs,
+            R.sort((a,b) => b[1] - a[1]),
+            R.map(x => x[0]),
+            R.take(k)
+        )(nums);
+        console.log(result);
+    </script>
+</html>
